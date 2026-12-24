@@ -1,0 +1,30 @@
+# Training runs, models, caches, and vendored builds
+runs/
+models/
+cache/
+vendor/
+unsloth_compiled_cache/
+ranking-drop.txt
+
+# Model weights and checkpoints
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Python virtual environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Logs, OS, and editor artifacts
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

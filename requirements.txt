@@ -1,0 +1,20 @@
+# Pinned set, resolved and tested together 2026-12-14 (Python 3.12, RTX 3060).
+# torch/torchvision install first from the CUDA index in torch.index (setup.sh / setup.ps1).
+torch==2.14.0
+torchvision==0.29.1
+unsloth==2026.12.8
+unsloth_zoo==2026.12.6
+transformers==5.18.0
+peft==0.22.0
+trl==1.19.0
+datasets==4.8.5
+bitsandbytes==0.51.0
+accelerate==1.16.0
+huggingface_hub==1.33.0
+safetensors==0.8.0
+sentencepiece==0.2.3
+protobuf==7.37.0
+numpy==2.5.5
+PyYAML==6.0.4
+PySide6==6.12.1
+triton-windows==3.9.0.post30; sys_platform == "win32"
